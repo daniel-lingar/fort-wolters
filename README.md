@@ -14,7 +14,7 @@ Print-ready Markdown appraiser packet:
 
 [AUCTION_APPRAISER_EVIDENCE_PACKET.md](AUCTION_APPRAISER_EVIDENCE_PACKET.md)
 
-Curated photo gallery (9 images):
+Curated photo gallery (6 images):
 
 https://daniel-lingar.github.io/fort-wolters/photo-gallery.html
 
@@ -71,7 +71,7 @@ The evidence packet separates:
 
 ## Claim boundaries
 
-This archive does not set an asking price, market value, or auction estimate. It does not claim that the lighter was carried in Vietnam, used in combat, officially issued by Hughes, or manufactured by a company beyond the base-stamp wording visible in the object photographs.
+Two-door setup: the public presentation page (index) offers the artifact to collectors at $399.95 or best reasonable offer. The auction/appraiser evidence packet is intentionally price-free so it does not anchor specialist estimates, and this archive does not set a market value or auction estimate. It does not claim that the lighter was carried in Vietnam, used in combat, officially issued by Hughes, or manufactured by a company beyond the base-stamp wording visible in the object photographs.
 
 The phrase “Member, First Graduating Class Using Hughes TH-55A Helicopter” is presented as inscription evidence from the lighter itself. Independent verification of that historical statement should be determined by a qualified appraiser, auction specialist, or additional Army aviation records.
 
