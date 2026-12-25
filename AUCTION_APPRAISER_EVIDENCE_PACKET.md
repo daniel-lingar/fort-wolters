@@ -2,7 +2,7 @@
 
 **Archive ID:** FW-ARC-0001  
 **Object:** 1965 Fort Wolters Class 65-9WA Presentation Lighter — Named to WOC Arthur P. Lancy Jr.  
-**Packet date:** October 2026  
+**Packet date:** December 2026 edition  
 **Online evidence packet:** https://daniel-lingar.github.io/fort-wolters/heritage-consignment.html
 
 *This packet presents physical artifact evidence, separated historical context, curated object photography, and external archival cross-references for specialist review, category placement, and condition assessment.*
