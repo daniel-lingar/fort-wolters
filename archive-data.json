@@ -1,24 +1,24 @@
 {
   "archive_name": "Fort Wolters Class 65-9WA Research Archive",
-  "focus": "Company B, 25th Aviation Battalion (mid-1966 through mid-1967)",
+  "focus": "Company B, 25th Aviation Battalion (Lancy individual service dates unverified; Air Medal listing dated April 3, 1967)",
   "primary_artifact": "FW-ARC-0001",
   "version": "1.0.0",
-  "last_updated": "2026-10-31",
+  "last_updated": "2027-01-01",
   "units": [
     {
       "id": "unit-25avn-b",
       "name": "25th Aviation Battalion",
       "company": "Company B",
       "designation": "Co. B, 25th Avn. Bn.",
-      "service_period": "mid-1966 through mid-1967",
+      "service_period": "Not established by cited sources (individual 1966-67 service dates unverified; Air Medal listing dated April 3, 1967 is the dated record)",
       "location": "Vietnam (Cu Chi, Iron Triangle)",
-      "description": "Company B, 25th Aviation Battalion served in Vietnam from mid-1966 through mid-1967. The unit operated in the Cu Chi and Iron Triangle region, conducting support and transport operations. Multiple pilots from Company B earned Air Medals for their service during this period.",
+      "description": "Arthur P. Lancy Jr. is documented in Co. B, 25th Avn. Bn. by an Air Medal listing in Tropic Lightning News, Vol. 2 No. 13, April 3, 1967. His individual service dates are not established by cited sources. Service-context research places the unit in the Cu Chi and Iron Triangle region; unit-level dates are not stated as fact here.",
       "notable_personnel": [
         {
           "name": "Arthur P. Lancy Jr.",
           "rank_at_training": "WOC (Warrant Officer Candidate)",
           "rank_at_service": "WO (Warrant Officer)",
-          "training_class": "Class 65-9W",
+          "training_class": "Class 65-9W (VHPA listing; lighter obverse reads Class 65-9WA)",
           "training_year": 1965,
           "training_location": "Fort Wolters, Texas",
           "service_unit": "Co. B, 25th Avn. Bn.",
@@ -38,7 +38,7 @@
       "year": 1965,
       "location": "Fort Wolters, Texas",
       "aircraft": "Hughes TH-55A Osage",
-      "significance": "Class 65-9W was among the first full classes to utilize the Hughes TH-55A Osage as the Army's primary trainer at Fort Wolters. This class represents the 'dawn of the Osage era' in Army Aviation training.",
+      "significance": "The lighter inscription states Class 65-9WA (obverse marking; VHPA lists 65-9W / 65-9 R/W) was the first graduating class using the Hughes TH-55A. That is inscription evidence only, unverified, pending specialist verification; relationship to the two Goulding evaluation classes is not yet independently verified.",
       "vhpa_sources": {
         "class_photo_url": "https://www.vhpa.org/wocpics/65-9w.jpg",
         "roster_url": "https://www.vhpa.org/wocpics/65-9wnames.jpg",
@@ -57,13 +57,13 @@
   "historical_context": {
     "hughes_th55a_adoption": {
       "year_adopted": 1964,
-      "significance": "Marked a major transition in Army Aviation primary training from fixed-wing to rotary-wing aircraft",
-      "class_65_9w_role": "Among the first full classes to train on the Osage at Fort Wolters"
+      "significance": "No fixed-wing-to-rotary-wing transition claim is made here. Maj. Melvin K. Goulding, Army Aviation, June 1965, documents the TH-55A evaluation under USATRECOM Project 4-3-1000-01-A, concluded March 20, 1965, with 68 students in two test classes, half Hughes and half Hiller; the evaluation classes are not identified by number.",
+      "class_65_9w_role": "First-graduating-class status is inscription evidence only (lighter obverse: Class 65-9WA; VHPA listing: 65-9W / 65-9 R/W), unverified pending specialist verification"
     },
     "25th_aviation_battalion": {
-      "deployment_date": "April 30, 1966",
+      "deployment_date": "April 30, 1966 (unit-level date, unverified in cited sources in this archive)",
       "service_region": "Cu Chi, Iron Triangle, Vietnam",
-      "service_end": "mid-1967",
+      "service_end": "mid-1967 (unit-level date, unverified in cited sources in this archive; Lancy individual service dates not established)",
       "operations": "Support and transport operations",
       "awards": "Multiple Air Medal recipients"
     }
@@ -99,16 +99,16 @@
       "artifact_id": "FW-ARC-0001",
       "artifact_title": "Class 65-9WA Presentation Lighter",
       "recipient": "WOC Arthur P. Lancy Jr.",
-      "class_connection": "Class 65-9W / 65-9WA",
+      "class_connection": "Class 65-9WA (lighter obverse) / 65-9W, 65-9 R/W (VHPA listing)",
       "unit_connection": "Co. B, 25th Avn. Bn.",
-      "training_significance": "Named recipient of presentation lighter commemorating first graduating class using Hughes TH-55A Osage",
+      "training_significance": "Named recipient of presentation lighter whose inscription states first graduating class using Hughes TH-55A helicopter; inscription evidence only, unverified, pending specialist verification",
       "service_significance": "Recipient later earned Air Medal in Co. B, 25th Avn. Bn., Vietnam"
     }
   },
   "research_notes": {
-    "scope": "This archive focuses exclusively on Company B, 25th Aviation Battalion during its service period of mid-1966 through mid-1967.",
+    "scope": "This archive focuses on Company B, 25th Aviation Battalion service context. Lancy individual service dates are not established by cited sources; the Air Medal listing dated April 3, 1967 is the dated record.",
     "primary_artifact": "The Class 65-9WA presentation lighter named to WOC Arthur P. Lancy Jr. serves as the centerpiece artifact connecting Fort Wolters training to Vietnam service.",
-    "data_integrity": "All claims are tied to verified external sources (VHPA, Tropic Lightning News, 25th Infantry Division Association).",
+    "data_integrity": "Claims are labeled by source. The first-graduating-class claim is inscription evidence only and unverified; Lancy individual service dates are unverified; class designation is 65-9WA on the lighter obverse and 65-9W / 65-9 R/W in the VHPA listing.",
     "limitations": "The Tropic Lightning News citation establishes later service context only and does not prove the lighter was carried or used during Vietnam service."
   }
 }

@@ -68,7 +68,7 @@
 | Figure | Title | Caption |
 | :--- | :--- | :--- |
 | **Figure 1:** Obverse / Front | `photos/lighter-4.jpg` | Obverse/front view showing **Class 65-9WA** marking and **Hughes World Leader** helicopter insignia; primary object identification surface. |
-| **Figure 2:** Reverse Inscription | `photos/lighter-5.jpg` | Reverse inscription panel naming **WOC Arthur P. Lancy Jr.** and identifying the lighter as a 1965 Fort Wolters presentation piece for the first graduating class using the **Hughes TH-55A** helicopter. |
+| **Figure 2:** Reverse Inscription | `photos/lighter-5.jpg` | Reverse inscription panel naming **WOC Arthur P. Lancy Jr.** and showing the inscription stating first graduating class using the **Hughes TH-55A** helicopter at Fort Wolters, 1965 — inscription evidence only, unverified. |
 | **Figure 3:** Alternate Obverse (hinge edge) | `photos/lighter-15.jpg` | Alternate obverse angle showing the lighter body, hinge edge, and front engraving; documents construction and surface wear. |
 | **Figure 4:** Open-lid / Mechanism | `photos/lighter-16.jpg` | Lid-open view showing the reverse inscription with flint striker wheel and chimney mechanism visible; confirms mechanical integrity in as-found state. |
 | **Figure 5:** Maker Stamp | `photos/lighter-13.jpg` | Manufacturer marking **PARK Lighter / MADE IN U.S.A.** on the lighter body. |
@@ -113,7 +113,7 @@ Contemporary record: Maj. Melvin K. Goulding, *Army Aviation*, June 1965, pp. 32
 
 ### The five-point rarity argument
 
-1. **First TH-55A graduating-class context:** The lighter’s reverse inscription explicitly references membership in the **first graduating class using the Hughes TH-55A helicopter** — a cohort tied to the documented 1965 TH-55A evaluation period at Fort Wolters.
+1. **First TH-55A graduating-class context:** The lighter’s reverse inscription explicitly references membership in the **first graduating class using the Hughes TH-55A helicopter**. That is inscription evidence only, unverified; its relationship to the documented 1965 TH-55A evaluation classes is not yet independently verified.
 2. **Independent cross-verification:** The handwritten roster lists **“Lancy”** in the top row, and the period-engraved lighter names **WOC Arthur P. Lancy Jr.** — two independent primary sources pointing to the same person, same class, same historical moment.
 3. **Class attrition documentation:** The notation **“(orig. class mem.)”** associated with the front-row entries (**Jewell, Breton, and Neal** on the transcribed roster) documents that class composition changed mid-training — recording washouts, transfers, or replacements. This granular human detail is typically lost to time and is absent from official U.S. Army forms.
 4. **Vietnam-era cohort significance:** These 1965 Fort Wolters WOCs entered one of the highest-demand aviation career fields of the Vietnam War era. A documented roster of who trained together on the TH-55A before later deployment is precisely the type of primary material aviation historians and families seek. *(This describes historical cohort context; it does not prove this lighter was carried in Vietnam or used in combat.)*
